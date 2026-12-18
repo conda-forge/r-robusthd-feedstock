@@ -3,7 +3,7 @@
 
 package:
   name: r-robusthd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e6d57bdd4e21d22b7b233007ff13e5a7ec490e6093789058a3315deb381c24aa
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
